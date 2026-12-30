@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Sujay M
 
-<!--
-**Sujay-kulal/Sujay-kulal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **B.E. Computer Science & Engineering** student (2027) at Moodalkatte Institute of Technology, Kundapura (VTU), focused on **Backend Engineering**, **Full-Stack Web Development**, and **Cloud / DevOps**.
 
-Here are some ideas to get you started:
+- Building scalable REST APIs, full-stack web applications, and ML-powered systems
+- Open to **2027 Software Engineer, Backend Developer, Full-Stack Developer, and DevOps/Cloud** internships and full-time roles
+- Connect on [LinkedIn](https://www.linkedin.com/in/sujay-m-cs/) or reach out at [sujay.mj2006@gmail.com](mailto:sujay.mj2006@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+- **Languages:** Python, JavaScript, TypeScript, SQL, C++, C#
+- **Backend & APIs:** FastAPI, Flask, Node.js, Express.js, REST APIs
+- **Frontend:** React.js, Vite, HTML5, CSS3
+- **Databases:** PostgreSQL, Microsoft SQL Server, MongoDB, Firebase
+- **DevOps & Cloud:** Docker, Kubernetes, Git, GitHub, GitHub Actions, Vercel
+- **AI / ML:** Scikit-learn, LightGBM, Google Gemini API
