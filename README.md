@@ -14,7 +14,7 @@ Final-year B.E. CSE student building scalable backend APIs, cloud-native infrast
 | **Self-Healing Kubernetes Platform** | Autonomous K8s incident detection, safety policies, log pipeline, and AI-powered root cause analysis | Python, FastAPI, Kubernetes, Docker, Prometheus, Loki, Gemini | [Repo](https://github.com/Sujay-kulal/hacktofuture4-A09) |
 | **Weather Forecasting ML** | Full-stack 7-day temperature forecasting platform for 33 Indian states & UTs (MAE 1.04 °C, R² 0.972) | Python, FastAPI, LightGBM, PostgreSQL, React, TypeScript | [Repo](https://github.com/Sujay-kulal/Weather-Forecasting-Using-Machine-Learning) · [Live](https://weather-forecasting-using-machine-l.vercel.app/) |
 | **ResumeIQ** | Privacy-first ATS resume analyzer and AI builder with PDF/DOCX parsing and GitHub project extraction | React, Node.js, Express, Firebase, Gemini API | [Repo](https://github.com/Sujay-kulal/ResumeIQ) · [Live](https://resume-iq-six.vercel.app) |
-| **URL Shortener API** | Production-grade URL shortener with Alembic migrations, Docker, secure 7-char codes, and HTTP 307 redirects | Python, FastAPI, PostgreSQL, Alembic, Docker | [Repo](https://github.com/Sujay-kulal/url-shortner) |
+| **URL Shortener API** | Production-grade URL shortener with Alembic migrations, Docker, secure 7-char codes, and HTTP 307 redirects | Python, FastAPI, PostgreSQL, Alembic, Docker | [Repo](https://github.com/Sujay-kulal/url-shortener) |
 | **Developer Portfolio** | Full-stack interactive portfolio with 3D UI, dark/light themes, and Prisma-backed Admin CMS | Next.js, React, TypeScript, Prisma, Three.js | [Repo](https://github.com/Sujay-kulal/portfolio) · [Live](https://portfolio-drab-three-oubdl1rxgf.vercel.app) |
 
 ## Technical Stack
